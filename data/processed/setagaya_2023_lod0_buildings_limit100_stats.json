@@ -1,0 +1,26 @@
+{
+  "scanned_files": 12327,
+  "citygml_files_found": 437,
+  "building_files_used": 2,
+  "total_buildings_seen": 100,
+  "features_written": 100,
+  "skipped_no_lod0": 0,
+  "skipped_invalid_geometry": 0,
+  "output_crs": "EPSG:4326",
+  "bounds": [
+    139.60976053306797,
+    35.61157882902005,
+    139.6250280012625,
+    35.61680716928705
+  ],
+  "geometry_source_counts": {
+    "lod0RoofEdge": 100
+  },
+  "runtime_seconds": 0.2,
+  "detected_crs": {
+    "udx/bldg/53393438_bldg_6697_op.gml": "http://www.opengis.net/def/crs/EPSG/0/6697",
+    "udx/bldg/53393439_bldg_6697_op.gml": "http://www.opengis.net/def/crs/EPSG/0/6697"
+  },
+  "coordinate_transform_applied": false,
+  "coordinate_order_adjusted": true
+}

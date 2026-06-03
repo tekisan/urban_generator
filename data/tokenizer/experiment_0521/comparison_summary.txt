@@ -1,0 +1,9 @@
+Building-only tokenizer/detokenizer experiment completed.
+Encoded buildings: 275
+Reconstructed buildings: 275
+Token length after padding: 7200
+Skipped/failures recorded: 0
+Clamped coordinate values: 0
+Mean area error: 0.7471598187681605
+Mean IoU approx: 0.9643774818571237
+Warning: Temporary inferred origin from sample_buildings.geojson total_bounds minx,miny; this may not equal the true 256m patch lower-left origin.

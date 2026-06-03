@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Raw PLATEAU / CityGML source data and archives
+13112_setagaya-ku_pref_2023_citygml_2_op/
+13112_setagaya-ku_pref_2023_citygml_2_op.zip
+
+# Large generated geospatial outputs
+data/processed/setagaya_2023_lod0_buildings.geojson
+data/tokenizer/experiment_0521/6677_setagaya_lod0_building.geojson
+
+# OS metadata
+.DS_Store
+Thumbs.db

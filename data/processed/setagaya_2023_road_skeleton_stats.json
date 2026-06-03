@@ -1,0 +1,55 @@
+{
+  "input_road_features": 84685,
+  "valid_road_polygons": 283,
+  "dissolved_geometry_type": "MultiPolygon",
+  "projected_crs": "EPSG:6677",
+  "processing_bbox_lonlat": [
+    139.61,
+    35.611,
+    139.625,
+    35.617
+  ],
+  "input_bounds": [
+    139.57384009499063,
+    35.59092873324364,
+    139.6883721400659,
+    35.68369307481246
+  ],
+  "output_bounds": [
+    139.61000508415384,
+    35.61186946805425,
+    139.6249972692563,
+    35.616999939990826
+  ],
+  "resolution": 1.0,
+  "padding": 10.0,
+  "raster_shape": [
+    605,
+    1379
+  ],
+  "raster_bounds_projected": [
+    -20241.521840058205,
+    -43063.28870016938,
+    -18862.76892699535,
+    -42458.76266318153
+  ],
+  "skeleton_method": "skeletonize",
+  "skeleton_pixels": 9093,
+  "node_count": 430,
+  "edge_count": 234,
+  "connected_components": 196,
+  "average_degree": 1.0883720930232559,
+  "total_edge_length_m": 9145.428350235466,
+  "average_edge_length_m": 39.08302713775841,
+  "average_width_m": 7.236493670692925,
+  "width_percentiles": {
+    "p05": 2.0,
+    "p25": 4.0,
+    "p50": 6.0,
+    "p75": 8.85701432765368,
+    "p95": 17.01166840823241
+  },
+  "skipped_small_polygons": 13,
+  "skipped_invalid_geometries": 0,
+  "runtime_seconds": 8.145
+}

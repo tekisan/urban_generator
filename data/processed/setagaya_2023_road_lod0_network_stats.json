@@ -1,0 +1,38 @@
+{
+  "input": "13112_setagaya-ku_pref_2023_citygml_2_op.zip",
+  "output_geojson": "data\\processed\\setagaya_2023_road_lod0_network.geojson",
+  "scanned_files": 12327,
+  "citygml_files_found": 437,
+  "transportation_files_used": 0,
+  "road_features_seen": 82733,
+  "roads_with_lod0Network": 0,
+  "lod0_network_geometries_extracted": 0,
+  "features_written": 0,
+  "skipped_no_lod0Network": 82733,
+  "skipped_lod0Network_no_geometry": 0,
+  "skipped_invalid_geometry": 0,
+  "detected_crs_values": {
+    "http://www.opengis.net/def/crs/EPSG/0/6697": 79
+  },
+  "output_crs": "EPSG:4326",
+  "bounds": null,
+  "geometry_type_counts": {},
+  "total_length_m": 0.0,
+  "runtime_seconds": 6.47,
+  "coordinate_order_assumption": "Tokyo lat/lon pairs are swapped to GeoJSON lon/lat; projected CRS uses pyproj.",
+  "coordinate_transform_applied": false,
+  "coordinate_order_adjusted": false,
+  "road_polygon_comparison": {
+    "road_polygon_features": 84685,
+    "road_polygon_total_area_m2": 14103463.753532894,
+    "road_polygon_bounds": [
+      139.57384009499063,
+      35.59092873324364,
+      139.6883721400659,
+      35.68369307481246
+    ],
+    "lod0_network_features": 0,
+    "lod0_network_bounds": null,
+    "bounds_overlap": false
+  }
+}
